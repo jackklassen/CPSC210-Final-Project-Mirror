@@ -1,0 +1,22 @@
+{
+    "type": "Reviews",
+    "reviewsList": [{
+        "writenReview": "",
+        "User": {
+            "password": "password",
+            "readBooks": [],
+            "authorStatus": false,
+            "userId": 18,
+            "username": "name"
+        },
+        "Book": {
+            "pageCount": 360,
+            "author": "O'Reilly",
+            "totalRatings": [3],
+            "genre": "Technical",
+            "avgRating": 3,
+            "title": "Into to JSON"
+        },
+        "rating": 3
+    }]
+}

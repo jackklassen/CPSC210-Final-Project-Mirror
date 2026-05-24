@@ -1,0 +1,11 @@
+{
+    "type": "library",
+    "libraryList": [{
+        "pageCount": 360,
+        "author": "O'Reilly",
+        "totalRatings": [3],
+        "genre": "Technical",
+        "avgRating": 3,
+        "title": "Into to JSON"
+    }]
+}

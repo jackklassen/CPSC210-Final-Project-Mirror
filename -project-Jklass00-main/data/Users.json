@@ -1,0 +1,127 @@
+{
+    "usersList": [
+        {
+            "password": "writer",
+            "readBooks": [
+                {
+                    "pageCount": 200,
+                    "author": "Lewis Carroll",
+                    "totalRatings": [],
+                    "genre": "fantasy",
+                    "avgRating": 0,
+                    "title": "Alice in Wonderland"
+                },
+                {
+                    "pageCount": 1314,
+                    "author": "Alexandre Dumas ",
+                    "totalRatings": [],
+                    "genre": "Literature",
+                    "avgRating": 0,
+                    "title": "The Count of Monte Cristo"
+                },
+                {
+                    "pageCount": 0,
+                    "author": "Author",
+                    "totalRatings": [],
+                    "genre": "a good one",
+                    "avgRating": 0,
+                    "title": "this is a good book"
+                },
+                {
+                    "pageCount": 864,
+                    "author": "GRRM",
+                    "totalRatings": [],
+                    "genre": "Fantasy",
+                    "avgRating": 0,
+                    "title": "Game of Thrones"
+                }
+            ],
+            "authorStatus": true,
+            "userId": 5,
+            "username": "Author"
+        },
+        {
+            "password": "secret",
+            "readBooks": [
+                {
+                    "pageCount": 200,
+                    "author": "Lewis Carroll",
+                    "totalRatings": [],
+                    "genre": "fantasy",
+                    "avgRating": 0,
+                    "title": "Alice in Wonderland"
+                },
+                {
+                    "pageCount": 896,
+                    "author": "Frank Herbert",
+                    "totalRatings": [],
+                    "genre": "Sci-FI",
+                    "avgRating": 0,
+                    "title": "Dune"
+                }
+            ],
+            "authorStatus": true,
+            "userId": 1,
+            "username": "John"
+        },
+        {
+            "password": "123",
+            "readBooks": [
+                {
+                    "pageCount": 200,
+                    "author": "Lewis Carroll",
+                    "totalRatings": [],
+                    "genre": "fantasy",
+                    "avgRating": 0,
+                    "title": "Alice in Wonderland"
+                },
+                {
+                    "pageCount": 864,
+                    "author": "GRRM",
+                    "totalRatings": [],
+                    "genre": "Fantasy",
+                    "avgRating": 0,
+                    "title": "Game of Thrones"
+                }
+            ],
+            "authorStatus": false,
+            "userId": 2,
+            "username": "Emily"
+        },
+        {
+            "password": "Hunter2",
+            "readBooks": [],
+            "authorStatus": true,
+            "userId": 3,
+            "username": "Frank"
+        },
+        {
+            "password": "password",
+            "readBooks": [
+                {
+                    "pageCount": 140,
+                    "author": "Author",
+                    "totalRatings": [
+                        3,
+                        3
+                    ],
+                    "genre": "romance",
+                    "avgRating": 3,
+                    "title": "really good book"
+                },
+                {
+                    "pageCount": 200,
+                    "author": "Lewis Carroll",
+                    "totalRatings": [],
+                    "genre": "fantasy",
+                    "avgRating": 0,
+                    "title": "Alice in Wonderland"
+                }
+            ],
+            "authorStatus": false,
+            "userId": 0,
+            "username": "User"
+        }
+    ],
+    "type": "Users"
+}

@@ -1,0 +1,17 @@
+{
+    "usersList": [{
+        "password": "password",
+        "readBooks": [{
+            "pageCount": 360,
+            "author": "O'Reilly",
+            "totalRatings": [],
+            "genre": "Technical",
+            "avgRating": 0,
+            "title": "Into to JSON"
+        }],
+        "authorStatus": false,
+        "userId": 0,
+        "username": "name"
+    }],
+    "type": "Users"
+}

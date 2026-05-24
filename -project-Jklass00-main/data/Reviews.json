@@ -1,0 +1,40 @@
+{
+    "type": "Reviews",
+    "reviewsList": [{
+        "writenReview": "this is a really good book",
+        "User": {
+            "password": "password",
+            "readBooks": [{
+                "pageCount": 140,
+                "author": "Author",
+                "totalRatings": [
+                    3,
+                    3
+                ],
+                "genre": "romance",
+                "avgRating": 3,
+                "title": "really good book"
+            }],
+            "authorStatus": false,
+            "userId": 0,
+            "username": "User"
+        },
+        "Book": {
+            "pageCount": 140,
+            "author": "Author",
+            "totalRatings": [
+                3,
+                3,
+                3,
+                3,
+                3,
+                3,
+                3
+            ],
+            "genre": "romance",
+            "avgRating": 3,
+            "title": "really good book"
+        },
+        "rating": 3
+    }]
+}

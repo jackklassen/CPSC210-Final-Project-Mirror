@@ -1,0 +1,72 @@
+{
+    "type": "library",
+    "libraryList": [
+        {
+            "pageCount": 1314,
+            "author": "Alexandre Dumas ",
+            "totalRatings": [],
+            "genre": "Literature",
+            "avgRating": 0,
+            "title": "The Count of Monte Cristo"
+        },
+        {
+            "pageCount": 896,
+            "author": "Frank Herbert",
+            "totalRatings": [],
+            "genre": "Sci-FI",
+            "avgRating": 0,
+            "title": "Dune"
+        },
+        {
+            "pageCount": 864,
+            "author": "GRRM",
+            "totalRatings": [],
+            "genre": "Fantasy",
+            "avgRating": 0,
+            "title": "Game of Thrones"
+        },
+        {
+            "pageCount": 200,
+            "author": "Lewis Carroll",
+            "totalRatings": [],
+            "genre": "fantasy",
+            "avgRating": 0,
+            "title": "Alice in Wonderland"
+        },
+        {
+            "pageCount": 140,
+            "author": "Author",
+            "totalRatings": [
+                3,
+                3
+            ],
+            "genre": "romance",
+            "avgRating": 3,
+            "title": "really good book"
+        },
+        {
+            "pageCount": 350,
+            "author": "Author",
+            "totalRatings": [],
+            "genre": "really good one",
+            "avgRating": 0,
+            "title": "new book"
+        },
+        {
+            "pageCount": 0,
+            "author": "Author",
+            "totalRatings": [],
+            "genre": "a good one",
+            "avgRating": 0,
+            "title": "this is a good book"
+        },
+        {
+            "pageCount": 0,
+            "author": "Author",
+            "totalRatings": [],
+            "genre": "genre",
+            "avgRating": 0,
+            "title": "title"
+        }
+    ]
+}
